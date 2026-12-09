@@ -1,6 +1,7 @@
 <h1 align="center">Hi, I'm Álvaro Hermosilla Sánchez de Medina</h1>
 <h3 align="center">A graduated physicist from Córdoba University, Spain interested in AI development and DL</h3>
-
+<h3 align="center"> Técnico en Análisis de Datos y gestión de Datos en IESA-CSIC
+  
 - 📫 How to reach me **alvarohermosilla95@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
